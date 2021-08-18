@@ -1,0 +1,1 @@
+TakistanPlus CamoPlus brings new desert textures to the DayZ realm. This content is designed exclusively for Takistan.
